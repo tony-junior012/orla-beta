@@ -1,7 +1,6 @@
 # NotchFlow — versão de teste
 
-**Criado por Tony Júnior — Tony Jr Technology Company & Studios.**
-© 2026. Todos os direitos reservados.
+**Criado por Tony Júnior**
 
 Dynamic Island nativa para MacBooks com notch. Requer macOS 14 ou mais recente (Apple Silicon ou Intel).
 
