@@ -1,13 +1,15 @@
-# Termos de Uso do NotchFlow
+# Termos de Uso do Orla
+
+O Orla se chamava NotchFlow até a versão 1.0.13. Estes termos valem para as duas versões.
 
 **Titular:** Tony Júnior — Tony Jr Technology Company & Studios ("Titular").
 **Última atualização:** 10 de dezembro de 2026.
 
-Ao instalar ou usar o NotchFlow, você aceita estes termos. Se não concordar, não use o app.
+Ao instalar ou usar o Orla, você aceita estes termos. Se não concordar, não use o app.
 
 ## 1. Propriedade
 
-O NotchFlow, seu código, nome, ícone, interface, animações e documentação pertencem ao Titular.
+O Orla, seu código, nome, ícone, interface, animações e documentação pertencem ao Titular.
 Você recebe uma licença de uso, não a propriedade do software.
 © 2026 Tony Júnior — Tony Jr Technology Company & Studios. Todos os direitos reservados.
 
@@ -54,7 +56,7 @@ obrigação de pagamento.
 ## 8. Marcas de terceiros
 
 Apple, macOS, MacBook e Dynamic Island são marcas da Apple Inc. Claude é marca da Anthropic;
-Spotify, da Spotify AB; GitHub, da GitHub, Inc. O NotchFlow não é afiliado nem endossado por essas
+Spotify, da Spotify AB; GitHub, da GitHub, Inc. O Orla não é afiliado nem endossado por essas
 empresas. Dados de clima: [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0).
 
 ## 9. Lei aplicável
