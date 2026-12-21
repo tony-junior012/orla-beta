@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orla: a ilha no topo da tela do Mac e do Linux</title>
+  <meta name="description" content="O Orla transforma o notch do Mac numa ilha viva: música, timers, avisos e sessões do Claude Code no topo da tela. Beta para macOS; Linux em beta fechado.">
+  <meta name="theme-color" content="#13112b">
+  <meta property="og:title" content="Orla">
+  <meta property="og:description" content="A ilha no topo da tela: música, timers, avisos e Claude Code. Beta para macOS.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/orla-icone-512.png">
+  <link rel="icon" href="assets/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/cenas.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-baixar" viewBox="0 0 24 24"><path d="M12 3.5v11.2m0 0 4.6-4.6M12 14.7l-4.6-4.6M4.5 15.5v2.2a2.8 2.8 0 0 0 2.8 2.8h9.4a2.8 2.8 0 0 0 2.8-2.8v-2.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pausa" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4" height="15" rx="1.2" fill="currentColor"/><rect x="14" y="4.5" width="4" height="15" rx="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l12-7.2a1 1 0 0 0 0-1.72l-12-7.2A1 1 0 0 0 7 4.8z" fill="currentColor"/></symbol>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" data-topo>
+    <div class="conteiner topo-linha">
+      <a class="marca" href="./" aria-label="Orla, página inicial">
+        <img src="assets/favicon-64.png" alt="" width="30" height="30">
+        Orla
+      </a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="nav-principal" data-menu>Menu</button>
+      <nav class="nav" id="nav-principal" aria-label="Principal">
+        <ul class="nav-lista">
+          <li><a href="#ilha">Na ilha</a></li>
+          <li><a href="#plataformas">Plataformas</a></li>
+          <li><a href="#instalar">Instalar</a></li>
+          <li><a href="docs/">Documentação</a></li>
+          <li><a href="novidades/">Novidades</a></li>
+        </ul>
+      </nav>
+      <a class="botao botao-ilha botao-pequeno botao-topo" href="https://github.com/tony-junior012/orla-beta/releases/latest" data-link-dmg>Baixar para Mac</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="abertura" aria-labelledby="titulo-abertura" data-demo="abertura">
+      <div class="tela">
+        <div class="papel-de-parede" aria-hidden="true">
+          <svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="fita" x1="0" y1="0" x2="0.35" y2="1">
+                <stop offset="0" stop-color="#a8c9ff"/>
+                <stop offset="0.4" stop-color="#bd79ff"/>
+                <stop offset="0.75" stop-color="#ff8c9c"/>
+                <stop offset="1" stop-color="#ffb37a"/>
+              </linearGradient>
+              <filter id="brilho-fita" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="46"/></filter>
+              <linearGradient id="veu-lado" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#13112b" stop-opacity="0.5"/>
+                <stop offset="0.5" stop-color="#13112b" stop-opacity="0.35"/>
+                <stop offset="0.66" stop-color="#13112b" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="veu" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0.38" stop-color="#13112b" stop-opacity="0"/>
+                <stop offset="1" stop-color="#0d0b20" stop-opacity="0.78"/>
+              </linearGradient>
+            </defs>
+            <path d="M720 -10 C 730 120, 1010 160, 1060 300 C 1110 440, 940 480, 980 610 C 1020 730, 1220 790, 1440 900" fill="none" stroke="url(#fita)" stroke-width="150" stroke-linecap="round" opacity="0.55" filter="url(#brilho-fita)"/>
+            <path d="M720 -10 C 730 120, 1010 160, 1060 300 C 1110 440, 940 480, 980 610 C 1020 730, 1220 790, 1440 900" fill="none" stroke="url(#fita)" stroke-width="64" stroke-linecap="round" opacity="0.92"/>
+            <path d="M704 -10 C 712 118, 982 168, 1030 300 C 1076 432, 912 488, 952 614 C 990 730, 1180 800, 1400 905" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+            <rect width="1440" height="820" fill="url(#veu)"/>
+            <rect width="1440" height="820" fill="url(#veu-lado)"/>
+          </svg>
+        </div>
+        <div class="palco" data-material="solido"></div>
+
+        <div class="abertura-texto">
+          <h1 id="titulo-abertura">Tudo acontece na orla da tela.</h1>
+          <p class="abertura-lead">O Orla transforma o notch do Mac numa ilha viva. A música que está tocando, timers, avisos e as sessões do Claude Code aparecem ali em cima e somem quando você não precisa deles.</p>
+          <div class="abertura-acoes">
+            <a class="botao botao-claro" href="https://github.com/tony-junior012/orla-beta/releases/latest" data-link-dmg>
+              <svg aria-hidden="true"><use href="#i-baixar"/></svg>
+              Baixar para macOS
+            </a>
+            <a class="link-seco" href="#instalar">Como instalar</a>
+          </div>
+          <p class="abertura-versao">Beta aberto, para macOS 14 ou mais novo. <span data-versao-texto>Sempre a versão mais recente.</span></p>
+        </div>
+      </div>
+
+      <div class="tela-controles">
+        <ul class="cenas" aria-label="Escolha uma demonstração">
+          <li><button class="cena" type="button" data-cena="0" aria-pressed="true">Abrir e fechar</button></li>
+          <li><button class="cena" type="button" data-cena="1" aria-pressed="false">Bolhas</button></li>
+          <li><button class="cena" type="button" data-cena="2" aria-pressed="false">Troca de faixa</button></li>
+          <li><button class="cena" type="button" data-cena="3" aria-pressed="false">Avisos</button></li>
+        </ul>
+        <div class="controles-direita">
+          <div class="alternador" role="group" aria-label="Estilo da ilha">
+            <button type="button" data-material="solido" aria-pressed="true">Sólido</button>
+            <button type="button" data-material="vidro" aria-pressed="false">Vidro</button>
+          </div>
+          <button class="pausar" type="button" data-pausar aria-pressed="false">
+            <svg aria-hidden="true"><use href="#i-pausa"/></svg><span>Pausar</span>
+          </button>
+        </div>
+      </div>
+      <p class="legenda" data-legenda="abertura"><strong>Abrir e fechar.</strong> Passe o cursor pelo notch e a ilha abre com uma mola leve; ao sair, ela volta sem quicar.</p>
+    </section>
+
+    <section class="secao" id="ilha" aria-labelledby="titulo-ilha">
+      <div class="conteiner">
+        <h2 class="secao-titulo" id="titulo-ilha">Uma ilha que muda de forma para cada coisa</h2>
+        <p class="secao-lead">Fechada, ela tem o tamanho do notch. Com algo acontecendo, ganha os lados. Aberta, vira um painel com páginas. Cada mudança é uma mola, nunca um corte.</p>
+
+        <div class="demo-linha" data-demo="midia">
+          <div class="demo-tela-bloco">
+            <div class="mini-tela" aria-hidden="true">
+              <div class="palco"></div>
+              <p class="mini-tela-rotulo" data-legenda>Faixa nova: a ilha abre e mostra o que começou a tocar.</p>
+            </div>
+            <div class="demo-controles">
+              <div class="alternador" role="group" aria-label="Como mostrar a troca de faixa">
+                <button type="button" data-modo="abrir" aria-pressed="true">Abrir a ilha</button>
+                <button type="button" data-modo="discreto" aria-pressed="false">Discreto</button>
+              </div>
+              <button class="pausar" type="button" data-pausar aria-pressed="false"><svg aria-hidden="true"><use href="#i-pausa"/></svg><span>Pausar</span></button>
+            </div>
+          </div>
+          <div class="demo-texto">
+            <h3>Música e vídeo</h3>
+            <p>Spotify e Música mostram capa, título, posição e controles. Qualquer outro app que toque som, como Safari, Chrome ou VLC, aparece com o próprio ícone, detectado pelo áudio do sistema.</p>
+            <ul>
+              <li>Faixa nova: a ilha abre ou, no modo discreto, só escreve o nome ao lado da câmera.</li>
+              <li>Por padrão, só apps de música anunciam a troca. Vídeos e navegadores ficam de fora.</li>
+              <li>Trocar rápido não abre a ilha: a faixa só é anunciada depois de 1,2 s tocando, e três trocas em menos de um minuto no mesmo app pausam os avisos.</li>
+              <li>Deslize com dois dedos na ilha para passar de faixa.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="demo-linha invertida" data-demo="bolhas">
+          <div class="demo-tela-bloco">
+            <div class="mini-tela floresta" aria-hidden="true">
+              <div class="palco"></div>
+              <p class="mini-tela-rotulo">Ilha flutuante, como no Linux e em monitores sem notch</p>
+            </div>
+            <div class="demo-controles">
+              <button class="pausar" type="button" data-pausar aria-pressed="false"><svg aria-hidden="true"><use href="#i-pausa"/></svg><span>Pausar</span></button>
+            </div>
+          </div>
+          <div class="demo-texto">
+            <h3>Várias atividades ao mesmo tempo</h3>
+            <p>Com música, timer e outras atividades juntas, a principal fica na ilha e as outras saem em bolhas, até três: à direita, à esquerda e uma presa à primeira. Toque numa bolha para trocá-la com a principal.</p>
+            <ul>
+              <li>Ao abrir, a ilha engole as bolhas pelo mesmo pescoço líquido. Se fechar antes de terminar, elas saem de novo.</li>
+              <li>Modo Duo: duas atividades ao mesmo tempo, uma de cada lado da câmera.</li>
+              <li>Deslize para os lados na ilha fechada para trocar qual atividade aparece.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="demo-linha" data-demo="claude">
+          <div class="demo-tela-bloco">
+            <div class="mini-tela" aria-hidden="true">
+              <div class="palco"></div>
+              <p class="mini-tela-rotulo">Sessão fictícia do Claude Code</p>
+            </div>
+            <div class="demo-controles">
+              <button class="pausar" type="button" data-pausar aria-pressed="false"><svg aria-hidden="true"><use href="#i-pausa"/></svg><span>Pausar</span></button>
+            </div>
+          </div>
+          <div class="demo-texto">
+            <h3>Claude Code na ilha</h3>
+            <p>Conecte o Claude Code e cada sessão aparece com o estado que os hooks oficiais informam: trabalhando, pedindo permissão, esperando você ou pronta. Sem evento recente, a ilha diz que não há sinal, em vez de inventar um estado.</p>
+            <ul>
+              <li>Permitir ou negar pela ilha, se você quiser. Sem resposta em 1 minuto, o terminal pergunta.</li>
+              <li>O asterisco e a palavra exata que o terminal mostra, no mesmo ritmo de 120 ms por quadro.</li>
+              <li>Uso da sessão de 5 horas e do limite semanal em anéis.</li>
+              <li>O Codex CLI avisa o fim do turno; Cursor e Gemini CLI são detectados.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="modulos-titulo">E o resto que cabe na ilha</h3>
+        <dl class="modulos">
+          <div><dt>Timer e cronômetro</dt><dd>Na ilha fechada ou numa bolha, e continuam contando se o app reabrir.</dd></div>
+          <div><dt>Shelf</dt><dd>Arraste arquivos até o notch para deixá-los à mão. Abra, mostre no Finder, envie por AirDrop ou arraste de volta.</dd></div>
+          <div><dt>Calendário e Lembretes</dt><dd>O mês com os dias marcados, a agenda do dia e o botão Entrar em chamadas de Zoom, Meet, Teams, Webex e FaceTime.</dd></div>
+          <div><dt>Teleprompter</dt><dd>Roteiros que rolam por velocidade ou acompanhando a sua voz, reconhecida no próprio Mac.</dd></div>
+          <div><dt>Mirror</dt><dd>Um espelho rápido pela câmera. É só prévia: nada é gravado.</dd></div>
+          <div><dt>Volume e brilho</dt><dd>O aviso de volume do macOS dá lugar à ilha, em barra, segmentos ou porcentagem. Brilho é opcional.</dd></div>
+          <div><dt>Bateria e energia</dt><dd>Carregamento, tempo até carregar, Modo Pouca Energia e a bateria dos AirPods ao conectar.</dd></div>
+          <div><dt>Manter acordado</dt><dd>30 min, 1 h, 2 h ou até desligar, mostrado como uma atividade.</dd></div>
+          <div><dt>Copiados</dt><dd>Opcional: os últimos 20 textos copiados, só na memória. Senhas de gerenciadores ficam de fora.</dd></div>
+          <div><dt>Clima</dt><dd>Opcional: pela cidade que você digitar, via Open-Meteo, sem cadastro.</dd></div>
+          <div><dt>CI do GitHub</dt><dd>Opcional: avisa quando um pull request passa ou falha, pelo <code>gh</code> com o seu login.</dd></div>
+          <div><dt>Downloads, Bluetooth e Foco</dt><dd>Progresso de downloads, aparelhos que conectam e o Foco ativo, cada um ligado por você.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao" id="plataformas" aria-labelledby="titulo-plataformas">
+      <div class="conteiner">
+        <h2 class="secao-titulo" id="titulo-plataformas">Onde o Orla roda</h2>
+        <div class="plataformas">
+          <article class="plataforma plataforma-mac" aria-labelledby="pl-mac">
+            <span class="estado">Beta aberto</span>
+            <h3 id="pl-mac">macOS</h3>
+            <p>A versão mais completa, com tudo o que está nesta página. Nasce do notch do MacBook e vira uma ilha flutuante em monitores sem notch.</p>
+            <ul>
+              <li>macOS 14 Sonoma ou mais novo</li>
+              <li>Apple Silicon e Intel</li>
+              <li>Atualiza pelo próprio app, em Configurações › Sobre</li>
+            </ul>
+            <a class="botao botao-claro botao-pequeno" href="#instalar" data-aba-link="mac">Instalar no Mac</a>
+          </article>
+          <article class="plataforma" aria-labelledby="pl-linux">
+            <span class="estado fechado">Beta fechado</span>
+            <h3 id="pl-linux">Linux</h3>
+            <p>Ubuntu e Linux Mint, com a ilha desenhada pelo próprio ambiente gráfico: uma extensão do GNOME Shell e outra do Cinnamon. Ainda sem download público.</p>
+            <ul>
+              <li>Ubuntu 24.04 ou mais novo (GNOME 45+)</li>
+              <li>Linux Mint 22 com Cinnamon</li>
+              <li>Ilha e bolhas, música e vídeo, Claude Code, timer, bateria, volume e brilho</li>
+            </ul>
+            <a class="botao botao-contorno botao-pequeno" href="#instalar" data-aba-link="linux">Ver requisitos</a>
+          </article>
+          <article class="plataforma plataforma-windows" aria-labelledby="pl-win">
+            <span class="estado breve">Em breve</span>
+            <h3 id="pl-win">Windows</h3>
+            <p>Planejado para depois do Linux, como uma ilha flutuante no topo da tela. Ainda sem data.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="instalar" aria-labelledby="titulo-instalar">
+      <div class="conteiner">
+        <h2 class="secao-titulo" id="titulo-instalar">Instalar</h2>
+
+        <div class="abas" role="tablist" aria-label="Sistema">
+          <button class="aba" role="tab" type="button" id="aba-mac" aria-controls="painel-mac" aria-selected="true">macOS</button>
+          <button class="aba" role="tab" type="button" id="aba-linux" aria-controls="painel-linux" aria-selected="false" tabindex="-1">Linux</button>
+        </div>
+
+        <div class="aba-painel" role="tabpanel" id="painel-mac" aria-labelledby="aba-mac" tabindex="0">
+          <div class="instalar-grade">
+            <div class="download">
+              <a class="botao botao-ilha" href="https://github.com/tony-junior012/orla-beta/releases/latest" data-link-dmg>
+                <svg aria-hidden="true"><use href="#i-baixar"/></svg>
+                <span data-rotulo-dmg>Baixar a versão mais recente</span>
+              </a>
+              <p class="download-detalhe" data-detalhe-dmg>O DMG fica na página da release mais recente, no GitHub.</p>
+              <div class="hash" data-hash hidden>
+                <span>SHA-256</span>
+                <code data-sha></code>
+                <button class="copiar" type="button" data-copiar-de="[data-sha]">Copiar</button>
+              </div>
+              <ul class="requisitos" aria-label="Requisitos">
+                <li><span>Sistema</span><span>macOS 14 Sonoma ou mais novo</span></li>
+                <li><span>Processador</span><span>Apple Silicon ou Intel</span></li>
+                <li><span>Tela</span><span>Com notch ou sem (a ilha flutua)</span></li>
+                <li><span>Licença</span><span>Gratuita, de teste, pelos <a href="termos/">Termos de Uso</a></span></li>
+              </ul>
+              <a href="https://github.com/tony-junior012/orla-beta/releases">Todas as versões no GitHub</a>
+            </div>
+
+            <div>
+              <ol class="passos">
+                <li>
+                  <h4>Arraste para Aplicativos</h4>
+                  <p>Abra o DMG e arraste o Orla para a pasta Aplicativos.</p>
+                </li>
+                <li>
+                  <h4>Abra o Orla</h4>
+                  <p>O app não é notarizado pela Apple, então o macOS bloqueia a primeira abertura.</p>
+                </li>
+                <li>
+                  <h4>Libere uma vez</h4>
+                  <p>Em Ajustes do Sistema › Privacidade e Segurança, role até o aviso sobre o Orla e clique em <strong>Abrir Mesmo Assim</strong>. Só é preciso na primeira vez.</p>
+                </li>
+                <li>
+                  <h4>Olhe para o topo</h4>
+                  <p>O Orla fica na barra de menus, não no Dock. Passe o cursor pelo notch ou use <span class="atalho"><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>N</kbd></span> para abrir a ilha.</p>
+                </li>
+              </ol>
+              <p class="nota">Para atualizar: Configurações › Sobre › Verificar atualizações. O app baixa a versão nova, confere o SHA-256, a assinatura e a versão, e reabre com as suas configurações. Ao instalar, você aceita os <a href="termos/">Termos de Uso</a>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="aba-painel" role="tabpanel" id="painel-linux" aria-labelledby="aba-linux" tabindex="0" hidden>
+          <div class="aviso-caixa" data-linux-fechado>
+            <h3>Beta fechado</h3>
+            <p>O pacote <code>.deb</code> e o repositório APT do Orla para Linux estão prontos e testados, mas ainda não foram publicados. Quando forem, os comandos de instalação aparecem aqui.</p>
+          </div>
+          <div data-linux-comandos hidden></div>
+
+          <div class="instalar-grade" style="margin-top: var(--e-7)">
+            <div>
+              <h3>Requisitos</h3>
+              <ul class="requisitos" aria-label="Requisitos do Linux" style="margin-top: var(--e-4)">
+                <li><span>Ubuntu</span><span>24.04 LTS ou mais novo, com GNOME 45 ou mais novo</span></li>
+                <li><span>Linux Mint</span><span>22, com Cinnamon</span></li>
+                <li><span>Processador</span><span>x86-64 (amd64)</span></li>
+                <li><span>Ainda não</span><span>Ubuntu 22.04 (GNOME 42), Mint MATE e Xfce, KDE, Fedora, arm64</span></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Como vai funcionar</h3>
+              <ol class="passos" style="margin-top: var(--e-4)">
+                <li>
+                  <h4>Adicionar o repositório</h4>
+                  <p>Um repositório APT assinado com GPG: o <code>apt</code> confere cada atualização com a chave do Orla.</p>
+                </li>
+                <li>
+                  <h4>Instalar o pacote</h4>
+                  <p>Um só pacote, <code>orla</code>, com o núcleo, as extensões do GNOME e do Cinnamon e os Ajustes.</p>
+                </li>
+                <li>
+                  <h4>Abrir pelo menu</h4>
+                  <p>Na primeira vez, o Orla ativa a ilha e liga Abrir ao iniciar sessão. No GNOME, saia da sessão e entre de novo uma vez. No Cinnamon, a ilha aparece na hora.</p>
+                </li>
+                <li>
+                  <h4>Atualizar</h4>
+                  <p>Pelo Atualizador de Programas, junto com o resto do sistema.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <p class="nota" style="margin-top: var(--e-6)">Windows: em breve. Ainda não há versão para testar.</p>
+      </div>
+    </section>
+
+    <section class="secao" id="privacidade" aria-labelledby="titulo-privacidade">
+      <div class="conteiner">
+        <h2 class="secao-titulo" id="titulo-privacidade">O que acontece no seu computador fica nele</h2>
+        <ul class="privacidade-frases">
+          <li>Sem conta, servidor, analytics ou telemetria.<span>A rede só é usada em funções opcionais, direto com o serviço: capas do Spotify, clima, GitHub e a busca por atualizações.</span></li>
+          <li>Permissões só quando você pede.<span>Calendário, câmera, microfone e as outras são pedidas na hora em que você liga a função, nunca na instalação.</span></li>
+          <li>Não grava áudio nem vídeo.<span>O Mirror mostra a câmera sem gravar e o Teleprompter ouve a sua voz no próprio Mac. Nada disso é salvo.</span></li>
+        </ul>
+        <p style="margin-top: var(--e-6)"><a href="docs/#privacidade">Ler a privacidade completa</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="conteiner">
+      <div class="rodape-grade">
+        <a class="marca" href="./" aria-label="Orla, página inicial"><img src="assets/favicon-64.png" alt="" width="30" height="30" loading="lazy">Orla</a>
+        <ul class="rodape-links">
+          <li><a href="docs/">Documentação</a></li>
+          <li><a href="novidades/">Novidades</a></li>
+          <li><a href="termos/">Termos de Uso</a></li>
+          <li><a href="https://github.com/tony-junior012/orla-beta/releases">Releases no GitHub</a></li>
+        </ul>
+      </div>
+      <div class="rodape-legal">
+        <p>Criado por Tony Júnior, Tony Jr Technology Company &amp; Studios. © 2026. Todos os direitos reservados.</p>
+        <p>Apple, macOS, MacBook e Dynamic Island são marcas da Apple Inc. Claude é marca da Anthropic. O Orla não é afiliado nem endossado por essas empresas. As demonstrações desta página são animações feitas no navegador; faixas, sessões e números nelas são fictícios.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

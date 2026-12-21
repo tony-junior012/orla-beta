@@ -1,0 +1,426 @@
+{
+  "repositorio": "tony-junior012/orla-beta",
+  "gerado_em": "2026-12-21T00:58:58Z",
+  "releases": [
+    {
+      "tag": "v1.1.13",
+      "nome": "Orla 1.1.13",
+      "publicada_em": "2026-12-19T19:57:28Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.13",
+      "notas": "## Orla 1.1.13\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Troca de mídia mais inteligente:**\n\n- Trocar de vídeo ou de música muito rápido (Reels, Shorts, pular faixas) não abre mais a ilha a cada troca. A faixa só é anunciada depois de tocar por 1,2 s, e 3 trocas em menos de 1 minuto no mesmo app param os pop-ups até uma faixa tocar por 2,5 minutos. A ilha fechada continua mostrando o que está tocando.\n- Nova opção **Como mostrar**: abrir a ilha, ou **Discreto**, que mostra o nome da faixa e depois o artista ao lado da câmera, sem a ilha crescer.\n- Nova opção **Também em vídeos e navegadores** (desligada por padrão): YouTube, Reels, Shorts e outros vídeos não abrem mais a ilha; só apps de música mostram a troca.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.13.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.13-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.13.dmg`: `0980e90f6d0c52d2cffd0e75b38df82bc4e1465d5f058c5371832451e6ac28c3`\nSHA-256 do `NotchFlow-1.1.13-atualizacao.dmg`: `f74325685bb25f6b6c3ec219db857a4e1dcb9966b6f08d462512877d5738095d`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.13-atualizacao.dmg",
+          "tamanho": 6326919,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.13/NotchFlow-1.1.13-atualizacao.dmg",
+          "sha256": "f74325685bb25f6b6c3ec219db857a4e1dcb9966b6f08d462512877d5738095d"
+        },
+        {
+          "nome": "Orla-1.1.13.dmg",
+          "tamanho": 6329531,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.13/Orla-1.1.13.dmg",
+          "sha256": "0980e90f6d0c52d2cffd0e75b38df82bc4e1465d5f058c5371832451e6ac28c3"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.12",
+      "nome": "Orla 1.1.12",
+      "publicada_em": "2026-12-16T11:44:07Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.12",
+      "notas": "## Orla 1.1.12\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Tela cheia:**\n\n- Com a opção \"Mostrar em apps de tela cheia\" desligada, a ilha agora some de verdade quando outro app entra em tela cheia. O sistema nem sempre mantinha a janela da ilha fora desse espaço.\n- Funciona em telas com e sem notch. Uma janela apenas maximizada não conta como tela cheia.\n- A ilha some e volta com a mesma animação de quando ela se esconde ociosa. A detecção só olha o tamanho e a posição das janelas, então não pede nenhuma permissão.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.12.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.12-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.12.dmg`: `413b8089a46a1f04479c63ec13e71d9e6e283eb5836bf82064e88930d419bba8`\nSHA-256 do `NotchFlow-1.1.12-atualizacao.dmg`: `dc74806b81073a2a6dfe3c23c30bd8c9716229a4ffdf21dcd580298cd967b712`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.12-atualizacao.dmg",
+          "tamanho": 6327059,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.12/NotchFlow-1.1.12-atualizacao.dmg",
+          "sha256": "dc74806b81073a2a6dfe3c23c30bd8c9716229a4ffdf21dcd580298cd967b712"
+        },
+        {
+          "nome": "Orla-1.1.12.dmg",
+          "tamanho": 6321847,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.12/Orla-1.1.12.dmg",
+          "sha256": "413b8089a46a1f04479c63ec13e71d9e6e283eb5836bf82064e88930d419bba8"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.11",
+      "nome": "Orla 1.1.11",
+      "publicada_em": "2026-12-16T02:44:14Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.11",
+      "notas": "## Orla 1.1.11\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**A ilha engole as bolhas:**\n\n- Ao abrir o notch ou a ilha, as bolhas deixam de sumir de repente ou de ficar soltas acompanhando a borda que cresce. Agora a ilha as engole com a mesma animação líquida: cada bolha é puxada para dentro da borda, com o pescoço ligando as duas, e o ícone some junto.\n- A terceira bolha mergulha na borda da ilha enquanto a primeira também é engolida. Antes ela ficava do lado de fora, como um bloco preto.\n- Se a ilha fechar antes de terminar de engolir, as bolhas saem de novo.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.11.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.11-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.11.dmg`: `a927b916c2403b7088336f2daaacbe007fb0bc2d21dbe97db858c2fffbe3cdb5`\nSHA-256 do `NotchFlow-1.1.11-atualizacao.dmg`: `f3e27ef1531dbe025714d67f9aeee274c3340fa94259391507d9e90fbf66aa38`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.11-atualizacao.dmg",
+          "tamanho": 6271231,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.11/NotchFlow-1.1.11-atualizacao.dmg",
+          "sha256": "f3e27ef1531dbe025714d67f9aeee274c3340fa94259391507d9e90fbf66aa38"
+        },
+        {
+          "nome": "Orla-1.1.11.dmg",
+          "tamanho": 6272160,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.11/Orla-1.1.11.dmg",
+          "sha256": "a927b916c2403b7088336f2daaacbe007fb0bc2d21dbe97db858c2fffbe3cdb5"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.10",
+      "nome": "Orla 1.1.10",
+      "publicada_em": "2026-12-15T21:22:12Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.10",
+      "notas": "## Orla 1.1.10\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Terceira bolha sem falhas:**\n\n- Quando a terceira bolha saía da primeira ou voltava para ela, aparecia um bloco preto quadrado preenchendo o espaço entre a ilha e a primeira bolha. Isso foi corrigido: ela sai e volta com o mesmo \"pescoço\" líquido das outras.\n- A terceira bolha agora entra e sai por trás da primeira, em vez de passar por cima dela.\n- Enquanto a primeira bolha está saindo, trocando ou indo embora, a terceira some rápido e só volta a sair quando a primeira está no lugar. Antes ela ficava solta no ar.\n- Uma bolha cuja atividade só mudou de conteúdo não reinicia mais a animação.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.10.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.10-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.10.dmg`: `f0ef6f493c6c68b7e4cde4c7bdc991b874535433f2b6190e2adc2fa8bea6e8fb`\nSHA-256 do `NotchFlow-1.1.10-atualizacao.dmg`: `0feca43e6a4e50567b1cd2b9adef17277160ddcb596d2038c7098b2b62900904`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.10-atualizacao.dmg",
+          "tamanho": 6267222,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.10/NotchFlow-1.1.10-atualizacao.dmg",
+          "sha256": "0feca43e6a4e50567b1cd2b9adef17277160ddcb596d2038c7098b2b62900904"
+        },
+        {
+          "nome": "Orla-1.1.10.dmg",
+          "tamanho": 6268831,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.10/Orla-1.1.10.dmg",
+          "sha256": "f0ef6f493c6c68b7e4cde4c7bdc991b874535433f2b6190e2adc2fa8bea6e8fb"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.9",
+      "nome": "Orla 1.1.9",
+      "publicada_em": "2026-12-15T21:08:45Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.9",
+      "notas": "## Orla 1.1.9\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Bolhas ao lado da ilha:**\n\n- Cada bolha mantém o seu lugar: ao trocar a principal, só a bolha tocada muda, em vez de todas entrarem e saírem ao mesmo tempo. Ao abrir e fechar a ilha, cada bolha volta para o mesmo lugar.\n- O toque na bolha agora funciona também sob o notch. Antes, com o mouse sobre ela, as bolhas se recolhiam para dar espaço à barra de menus e o toque não chegava.\n- Ao abrir a ilha, as bolhas somem rápido em vez de ficarem aparecendo nas laterais. Ao fechar, elas só saem depois de a ilha terminar de encolher, e a terceira espera a primeira chegar ao lugar.\n- Nova opção **Máximo de bolinhas** (1 a 3, padrão 2), em Configurações › Atividades e gestos.\n\n**Mais leve:** o uso da conta Claude não é mais consultado de tempos em tempos. Ele só é atualizado quando algo acontece (uma sessão começa, um turno termina ou a página de IA abre), então com o Orla parado não roda nada.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.9.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.9-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.9.dmg`: `458028cab2ba352a44d509bf14ef98f324fe78201895e8a85ffcb474d192e87f`\nSHA-256 do `NotchFlow-1.1.9-atualizacao.dmg`: `bdd8ce2e205a360c7cb11a0a8992160c20526e9d210f907219963ca65c28d720`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.9-atualizacao.dmg",
+          "tamanho": 6259235,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.9/NotchFlow-1.1.9-atualizacao.dmg",
+          "sha256": "bdd8ce2e205a360c7cb11a0a8992160c20526e9d210f907219963ca65c28d720"
+        },
+        {
+          "nome": "Orla-1.1.9.dmg",
+          "tamanho": 6259482,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.9/Orla-1.1.9.dmg",
+          "sha256": "458028cab2ba352a44d509bf14ef98f324fe78201895e8a85ffcb474d192e87f"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.8",
+      "nome": "Orla 1.1.8",
+      "publicada_em": "2026-12-15T14:11:29Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.8",
+      "notas": "## Orla 1.1.8\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Correções:**\n\n- **Contador que não parava:** quando o Claude Code parava por limite de uso, erro de API ou porque você apertou Esc, o Orla continuava contando o tempo. Agora o fim do turno é percebido (pelo aviso `StopFailure` do Claude Code e pelo fim do arquivo da conversa), o contador para e a ilha mostra \"parou\" em vez de \"pronto\". Para o aviso `StopFailure` valer, clique em Conectar de novo em Configurações › IA; a leitura do arquivo da conversa funciona sem isso.\n- **Troca de conta:** os limites informados pelo Claude durante o uso valem mais que os do comando `claude` do terminal enquanto tiverem menos de 10 minutos. A cada atualização o Orla pergunta ao Claude Code quem está logado e descarta os números da conta anterior ao detectar a troca. Uma sessão nova também atualiza os limites na hora.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.8.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.8-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.8.dmg`: `25ec4252f7fe6d907152ec2a5bcb9efd95be71c6222f013981719516c0e44100`\nSHA-256 do `NotchFlow-1.1.8-atualizacao.dmg`: `78563072728128848443a82c3024b99a1dc1c626afb5ef80908789d6d5dbc8fd`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.8-atualizacao.dmg",
+          "tamanho": 6231929,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.8/NotchFlow-1.1.8-atualizacao.dmg",
+          "sha256": "78563072728128848443a82c3024b99a1dc1c626afb5ef80908789d6d5dbc8fd"
+        },
+        {
+          "nome": "Orla-1.1.8.dmg",
+          "tamanho": 6234727,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.8/Orla-1.1.8.dmg",
+          "sha256": "25ec4252f7fe6d907152ec2a5bcb9efd95be71c6222f013981719516c0e44100"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.7",
+      "nome": "Orla 1.1.7",
+      "publicada_em": "2026-12-15T13:41:51Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.7",
+      "notas": "## Orla 1.1.7\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Correção:**\n\n- Avisos como \"Claude: pronto\" agora aparecem na lista da página Início quando a ilha já está aberta. Antes, com a ilha aberta, o aviso era descartado porque se supunha que ele já estava na lista, mas a lista não o mostrava, então ele não aparecia em lugar nenhum. Os avisos saem da lista sozinhos depois do tempo normal; os avisos curtos de volume e brilho continuam fora dela.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.7.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.7-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.7.dmg`: `34ea96368f806c3fae09d2d2afeed6cd9c7e740a669a3d38c3606f96a0438dcd`\nSHA-256 do `NotchFlow-1.1.7-atualizacao.dmg`: `be316ca0e376f943a391c6bf86ca35f7ae314339f2c5b3556c7c536469c247c8`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.7-atualizacao.dmg",
+          "tamanho": 6199681,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.7/NotchFlow-1.1.7-atualizacao.dmg",
+          "sha256": "be316ca0e376f943a391c6bf86ca35f7ae314339f2c5b3556c7c536469c247c8"
+        },
+        {
+          "nome": "Orla-1.1.7.dmg",
+          "tamanho": 6199440,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.7/Orla-1.1.7.dmg",
+          "sha256": "34ea96368f806c3fae09d2d2afeed6cd9c7e740a669a3d38c3606f96a0438dcd"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.6",
+      "nome": "Orla 1.1.6",
+      "publicada_em": "2026-12-15T13:21:12Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.6",
+      "notas": "## Orla 1.1.6\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Correções:**\n\n- O contador do turno do Claude ao lado do notch (\"14m 22s\") não é mais cortado: o espaço agora é medido para o maior valor possível, e depois de 1 hora ele mostra horas e minutos.\n- Em telas sem notch, ícone e texto voltam a ficar cada um no seu canto da ilha, com o vão no meio, em vez de juntos no centro.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.6.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.6-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.6.dmg`: `8a03cf4eb5745d346ad4ef01cc98f5a20dbafe9d7a836e938f51fb4e429772c5`\nSHA-256 do `NotchFlow-1.1.6-atualizacao.dmg`: `4f9b7647aaa13833793b24760dbf26eab018bb5fcdac3b57a9a833e9edd129f9`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.6-atualizacao.dmg",
+          "tamanho": 6199882,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.6/NotchFlow-1.1.6-atualizacao.dmg",
+          "sha256": "4f9b7647aaa13833793b24760dbf26eab018bb5fcdac3b57a9a833e9edd129f9"
+        },
+        {
+          "nome": "Orla-1.1.6.dmg",
+          "tamanho": 6199632,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.6/Orla-1.1.6.dmg",
+          "sha256": "8a03cf4eb5745d346ad4ef01cc98f5a20dbafe9d7a836e938f51fb4e429772c5"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.5",
+      "nome": "Orla 1.1.5",
+      "publicada_em": "2026-12-15T12:55:48Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.5",
+      "notas": "## Orla 1.1.5\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Novidades:**\n\n- **Claude Code com a identidade do terminal:** o asterisco do Claude Code gira na ilha com o mesmo ritmo do terminal, na cor do Claude, e ao lado aparece a palavra exata que o terminal mostra (Brewing, Noodling, Flibbertigibbeting…). A palavra vem do próprio terminal, por uma opção em Configurações › IA que você liga quando quiser (adiciona um bloco marcado ao `~/.zshrc`; desligar remove). Sem ela, a ilha mostra só o asterisco e o tempo do turno, nunca uma palavra inventada. Cada ferramenta de IA tem a sua cor, e dá para desligar tudo.\n- **Anéis 5 e 7:** o uso do plano aparece como dois anéis, 5 (sessão de 5 horas) e 7 (limite de 7 dias), na ilha, na bolinha e na página IA.\n- **Até três bolinhas** ao mesmo tempo, cada uma saindo da peça vizinha com o pescoço líquido.\n- **Timer e cronômetro** aparecem e atualizam ao vivo na ilha, inclusive pausados.\n- **Teleprompter:** atalhos globais (⌃⌥[ voltar, ⌃⌥] avançar, ⌃⌥P iniciar/pausar, ⌃⌥= e ⌃⌥− velocidade), configuráveis, ativos só durante a apresentação, com legenda das teclas. `[` e `]` também funcionam na janela.\n- **Tela com notch:** nova opção Notch ou Dynamic Island, com a pílula colada na borda de cima.\n- **Texto nunca cortado:** a ilha cresce até caber a palavra ou o aviso; se passar da largura da tela, o texto desliza. Sob o notch os dois lados têm a mesma largura, então nada fica atrás da câmera. Em telas sem notch, o conteúdo fica junto no centro.\n\n**Correção:** atalhos globais diferentes podiam disparar juntos; agora cada um responde só à própria tecla.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.5.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.5-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.5.dmg`: `6729f7de8c4666463c5f9f93cc991ecb5345806bc48b0b3f1244203fd020e277`\nSHA-256 do `NotchFlow-1.1.5-atualizacao.dmg`: `9d456c72b76daef6d8c379c39af21432ce4039cda79b50f861dd417df26c207a`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.5-atualizacao.dmg",
+          "tamanho": 6200258,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.5/NotchFlow-1.1.5-atualizacao.dmg",
+          "sha256": "9d456c72b76daef6d8c379c39af21432ce4039cda79b50f861dd417df26c207a"
+        },
+        {
+          "nome": "Orla-1.1.5.dmg",
+          "tamanho": 6199752,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.5/Orla-1.1.5.dmg",
+          "sha256": "6729f7de8c4666463c5f9f93cc991ecb5345806bc48b0b3f1244203fd020e277"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.4",
+      "nome": "Orla 1.1.4",
+      "publicada_em": "2026-12-14T11:54:10Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.4",
+      "notas": "## Orla 1.1.4\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Correção:**\n\n- Com duas atividades iguais ao mesmo tempo (por exemplo, duas sessões do Claude), elas não ficam mais trocando de lugar entre a ilha e a bolinha a cada atualização. Antes, a que acabava de atualizar passava à frente da outra, e as duas se invertiam sem parar.\n- Agora as atividades contínuas mantêm a ordem em que começaram: a mais antiga fica na ilha e a outra na bolinha. A ordem só muda quando um turno realmente começa ou termina. Notificações curtas continuam com a mais nova na frente.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.4.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.4-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.4.dmg`: `1af68acaf0adee3680f9132253b06429bc7264fe27a6d08e99416d8bc53d7302`\nSHA-256 do `NotchFlow-1.1.4-atualizacao.dmg`: `c1b3a5e6d0cdfde57099b1e40f340dfdedc2c5025d84207a3b739d436ffa6b45`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.4-atualizacao.dmg",
+          "tamanho": 5919731,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.4/NotchFlow-1.1.4-atualizacao.dmg",
+          "sha256": "c1b3a5e6d0cdfde57099b1e40f340dfdedc2c5025d84207a3b739d436ffa6b45"
+        },
+        {
+          "nome": "Orla-1.1.4.dmg",
+          "tamanho": 5920612,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.4/Orla-1.1.4.dmg",
+          "sha256": "1af68acaf0adee3680f9132253b06429bc7264fe27a6d08e99416d8bc53d7302"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.3",
+      "nome": "Orla 1.1.3",
+      "publicada_em": "2026-12-14T04:52:52Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.3",
+      "notas": "## Orla 1.1.3\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Ajuste:**\n\n- Ao levar o mouse à barra de menus, a ilha sem notch (flutuante) agora desaparece como uma peça só, num único fade. Antes, a forma encolhia, os ícones laterais recolhiam e a bolinha sumia por conta própria ao mesmo tempo, o que dava um efeito quebrado.\n- Na tela com notch de verdade, os lados continuam recolhendo para dentro do notch, sem mudança.\n- Medido em build de release: cerca de 34 MB de memória e 0,2% de CPU parado, sem crescer depois de 50 ciclos de sumir e voltar. Dados em disco: cerca de 1 MB.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.3.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.3-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.3.dmg`: `d40627c8bec936027726d5a46a81d9ffb2dcfd8c10fec03446c0c7ca7876aba2`\nSHA-256 do `NotchFlow-1.1.3-atualizacao.dmg`: `6f656bc9dd804938326bc2a623e867457d0a9e11f602b551d341e31e47d3536e`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.3-atualizacao.dmg",
+          "tamanho": 5919087,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.3/NotchFlow-1.1.3-atualizacao.dmg",
+          "sha256": "6f656bc9dd804938326bc2a623e867457d0a9e11f602b551d341e31e47d3536e"
+        },
+        {
+          "nome": "Orla-1.1.3.dmg",
+          "tamanho": 5920142,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.3/Orla-1.1.3.dmg",
+          "sha256": "d40627c8bec936027726d5a46a81d9ffb2dcfd8c10fec03446c0c7ca7876aba2"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.2",
+      "nome": "Orla 1.1.2",
+      "publicada_em": "2026-12-14T04:37:48Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.2",
+      "notas": "## Orla 1.1.2\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Correções (recomendado para quem está na 1.1.1):**\n\n- Corrige o fechamento inesperado do app: os pontos de página da ilha liam uma lista que mudava durante o desenho.\n- Corrige outro fechamento silencioso: o app não encerra mais ao escrever num auxiliar que já tinha terminado.\n- Corrige o auxiliar de mídia, que falhava ao ler a duração infinita de vídeos e transmissões ao vivo (por exemplo no Edge) e reiniciava a cada 2 s. Isso fazia a mídia entrar e sair da ilha sem parar e a bolinha trocar de conteúdo o tempo todo.\n- Se o auxiliar continuar falhando, o app usa o modo padrão de detectar mídia.\n- A troca de conteúdo dos lados da ilha ficou mais rápida e leve: só os ícones mudam, sem desfocar a ilha inteira.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.2.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.2-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.2.dmg`: `8a43a728874e25ba9eb789d86fed8f415fda69556d1a8692e74aa5e272013b09`\nSHA-256 do `NotchFlow-1.1.2-atualizacao.dmg`: `871857fd5cf5edbec33c4af10a85e2d991ef9ede4f723c32026371cd7ae24bc1`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.2-atualizacao.dmg",
+          "tamanho": 5919156,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.2/NotchFlow-1.1.2-atualizacao.dmg",
+          "sha256": "871857fd5cf5edbec33c4af10a85e2d991ef9ede4f723c32026371cd7ae24bc1"
+        },
+        {
+          "nome": "Orla-1.1.2.dmg",
+          "tamanho": 5920432,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.2/Orla-1.1.2.dmg",
+          "sha256": "8a43a728874e25ba9eb789d86fed8f415fda69556d1a8692e74aa5e272013b09"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.1",
+      "nome": "Orla 1.1.1",
+      "publicada_em": "2026-12-14T04:21:42Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.1",
+      "notas": "## Orla 1.1.1\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Bolinha ao lado da ilha, refeita para ficar fiel à Dynamic Island do iPhone:**\n\n- Sai da ilha já no tamanho final, ligada por um \"pescoço\" líquido que afina até sumir antes de se soltar.\n- Passa um pouco do lugar e volta com suavidade, parando bem perto da ilha (cerca de 10% da altura).\n- Depois de solta, não gruda de novo na volta.\n- Ao tocar, mergulha na ilha, troca de conteúdo e sai de novo, sem nada passar por baixo da câmera.\n- No notch, a bolinha agora é uma pequena peça no formato do notch, pendurada no topo da tela, com os mesmos cantos da ilha.\n- Bordas nítidas e menos processamento (desenho vetorial, sem filtros de desfoque).\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.1.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.1-atualizacao.dmg` existe só para o atualizador das versões antigas (NotchFlow 1.0.13 ou anterior).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.1.dmg`: `c7e4e185c75ac184337310f7629bb9fbcbb9800b9a814d3ac6d142dd886ae51e`\nSHA-256 do `NotchFlow-1.1.1-atualizacao.dmg`: `e057777056f9d6edacc3c0b1f94b57032048370a47f51c5874248a26031b2235`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.1-atualizacao.dmg",
+          "tamanho": 5912691,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.1/NotchFlow-1.1.1-atualizacao.dmg",
+          "sha256": "e057777056f9d6edacc3c0b1f94b57032048370a47f51c5874248a26031b2235"
+        },
+        {
+          "nome": "Orla-1.1.1.dmg",
+          "tamanho": 5913504,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.1/Orla-1.1.1.dmg",
+          "sha256": "c7e4e185c75ac184337310f7629bb9fbcbb9800b9a814d3ac6d142dd886ae51e"
+        }
+      ]
+    },
+    {
+      "tag": "v1.1.0",
+      "nome": "Orla 1.1.0",
+      "publicada_em": "2026-12-14T03:55:23Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.1.0",
+      "notas": "## Orla 1.1.0 (antes NotchFlow)\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\nO NotchFlow agora se chama **Orla**. Suas configurações são mantidas.\n\n**Ilha**\n\n- **Bolinha ao lado da ilha:** com mais de uma atividade, a menos importante vai para uma bolinha separada, que sai da ilha como uma gota. Toque nela para trocar com a principal.\n- Várias atividades ao vivo: deslize para os lados ou clique com o botão do meio para trocar; deslize para baixo para abrir; deslize um aviso para dispensá-lo.\n- Modo Duo (uma atividade de cada lado da câmera) e contorno colorido opcional.\n- As animações não passam mais por baixo da câmera do notch.\n- Opção de esconder a ilha em gravações de tela.\n\n**HUD:** estilos barra, segmentos ou porcentagem; ícone do fone ou caixa de som; efeito elástico em 0% e 100%; brilho opcional (Avançado).\n\n**Música:** aleatório, repetir, favoritar, copiar link, escolher a saída de áudio e título que rola quando é comprido.\n\n**Calendário:** página do mês com os dias marcados, botão **Entrar** em chamadas de vídeo e contagem regressiva do próximo evento ao lado da câmera.\n\n**Sistema:** manter o Mac acordado, aviso do Modo Pouca Energia, Foco ativo (opcional), bateria dos AirPods, efeitos sonoros e controles no menu da barra.\n\n**Configurações:** novo visual em Liquid Glass, tela de boas-vindas na primeira instalação e exportar/importar as configurações em arquivo.\n\n**Como atualizar:** em Configurações › Sobre › Verificar atualizações › Atualizar. Para instalar do zero, baixe o `Orla-1.1.0.dmg` e arraste o Orla para Aplicativos. O `NotchFlow-1.1.0-atualizacao.dmg` existe só para o atualizador das versões antigas.\n\nO macOS pode pedir de novo algumas permissões (Bluetooth, Acessibilidade).\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do `Orla-1.1.0.dmg`: `9401fdc8cd5687e523543e76c08b5d6e03183bbeb31ba48705db471d8069b2f7`\nSHA-256 do `NotchFlow-1.1.0-atualizacao.dmg`: `a867e5543eb128d1c6cb2dfef2d6004189329a4606cb783c3a83cc09e7d6c2bf`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.1.0-atualizacao.dmg",
+          "tamanho": 5900303,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.0/NotchFlow-1.1.0-atualizacao.dmg",
+          "sha256": "a867e5543eb128d1c6cb2dfef2d6004189329a4606cb783c3a83cc09e7d6c2bf"
+        },
+        {
+          "nome": "Orla-1.1.0.dmg",
+          "tamanho": 5903641,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.1.0/Orla-1.1.0.dmg",
+          "sha256": "9401fdc8cd5687e523543e76c08b5d6e03183bbeb31ba48705db471d8069b2f7"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.13",
+      "nome": "NotchFlow 1.0.13",
+      "publicada_em": "2026-12-11T11:45:41Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.13",
+      "notas": "## NotchFlow 1.0.13\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Teleprompter:**\n\n- Por voz, o texto agora vai um pouco à frente da sua fala, no seu ritmo. Para quando você para e espera quando você improvisa.\n- Novo visual, com barra de controles flutuante que se esconde sozinha e movimento mais suave.\n- Palavras já lidas ganham destaque progressivo.\n- Clique em uma palavra para ir até ela, role com dois dedos e use duplo clique para tocar ou pausar.\n\n**Como atualizar:** quem tem a 1.0.9 ou mais nova, em Configurações › Sobre › Verificar atualizações › Atualizar. Em versões anteriores, baixe o DMG e arraste o NotchFlow para a pasta Aplicativos.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `edf0d28ecd85389093f02fc472d2a7d91144d8c49d60824acde4e9154f09b1b6`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.13.dmg",
+          "tamanho": 5386497,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.13/NotchFlow-1.0.13.dmg",
+          "sha256": "edf0d28ecd85389093f02fc472d2a7d91144d8c49d60824acde4e9154f09b1b6"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.12",
+      "nome": "NotchFlow 1.0.12",
+      "publicada_em": "2026-12-11T04:42:26Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.12",
+      "notas": "## NotchFlow 1.0.12\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n**Teleprompter por voz refeito:**\n\n- No macOS 26 ou mais novo, usa o reconhecedor contínuo da Apple: não para nem recomeça no meio da leitura. Tudo no próprio Mac.\n- O texto espera quando você improvisa e encontra o lugar quando você pula um trecho, volta ou começa do meio.\n- Valores, porcentagens, horas, datas e abreviações são reconhecidos do jeito que se fala.\n- Ouve no idioma do roteiro, avisa quando o microfone está sem som e continua se você trocar de microfone.\n- O que estiver entre [colchetes] é lembrete e não precisa ser lido.\n\n**Como atualizar:** quem tem a 1.0.9 ou mais nova, em Configurações › Sobre › Verificar atualizações › Atualizar. Em versões anteriores, baixe o DMG e arraste o NotchFlow para a pasta Aplicativos.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `884ce47f3508ca459e917f6c032f5bab885f900732fd69aa405b9ae2c345ff5d`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.12.dmg",
+          "tamanho": 5286585,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.12/NotchFlow-1.0.12.dmg",
+          "sha256": "884ce47f3508ca459e917f6c032f5bab885f900732fd69aa405b9ae2c345ff5d"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.11",
+      "nome": "NotchFlow 1.0.11",
+      "publicada_em": "2026-12-10T20:44:06Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.11",
+      "notas": "## NotchFlow 1.0.11\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n- **Aviso de volume:** o efeito de vidro continua, sem a linha que aparecia como uma borda em volta.\n\n**Como atualizar:** quem tem a 1.0.9 ou mais nova, em Configurações › Sobre › Verificar atualizações › Atualizar. Em versões anteriores, baixe o DMG e arraste o NotchFlow para a pasta Aplicativos.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `2848a2919cd442fc17d07765e1d55e6a927c83f3873e6408396107d175dbc034`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.11.dmg",
+          "tamanho": 5125168,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.11/NotchFlow-1.0.11.dmg",
+          "sha256": "2848a2919cd442fc17d07765e1d55e6a927c83f3873e6408396107d175dbc034"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.10",
+      "nome": "NotchFlow 1.0.10",
+      "publicada_em": "2026-12-10T20:02:32Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.10",
+      "notas": "## NotchFlow 1.0.10\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n- **Itens fixados em \"Copiados\" ficam salvos:** voltam depois de fechar o app, reiniciar ou atualizar. Só os fixados vão para o disco (texto simples, só o seu usuário lê); o resto do histórico continua só na memória.\n\n**Como atualizar:** quem tem a 1.0.9, em Configurações › Sobre › Verificar atualizações › Atualizar. Em versões anteriores, baixe o DMG e arraste o NotchFlow para a pasta Aplicativos.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `36dfdcf33bf011a265113524686ed043cd9e1a453b4930cbd9ec6bdee74af891`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.10.dmg",
+          "tamanho": 5123483,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.10/NotchFlow-1.0.10.dmg",
+          "sha256": "36dfdcf33bf011a265113524686ed043cd9e1a453b4930cbd9ec6bdee74af891"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.9",
+      "nome": "NotchFlow 1.0.9",
+      "publicada_em": "2026-12-10T19:54:00Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.9",
+      "notas": "## NotchFlow 1.0.9\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n- **Atualização de dentro do app:** em Configurações › Sobre (ou no menu da barra, \"Verificar atualizações…\"). O app baixa, confere e reabre sozinho, mantendo suas configurações. A checagem diária é opcional.\n\n**Como instalar (só desta vez):** baixe o DMG, abra e arraste o NotchFlow para a pasta Aplicativos, substituindo o antigo. Das próximas versões em diante, basta o botão Atualizar.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `7fba1745b38685b7085ed828b25a090cf7b552cfeeadb54a9755dbc389069f93`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.9.dmg",
+          "tamanho": 5099734,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.9/NotchFlow-1.0.9.dmg",
+          "sha256": "7fba1745b38685b7085ed828b25a090cf7b552cfeeadb54a9755dbc389069f93"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.8",
+      "nome": "NotchFlow 1.0.8",
+      "publicada_em": "2026-12-10T19:39:02Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.8",
+      "notas": "## NotchFlow 1.0.8\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n- **Vários áudios ao mesmo tempo:** a ilha mostra o app que começou a tocar por último, sem ficar trocando. Um seletor no cartão de música escolhe qual app mostrar.\n- **Volume:** o aviso fica aberto enquanto você ajusta, e a barra pode ser arrastada na própria ilha (toque no alto-falante para silenciar).\n- **Substituir o indicador de volume do macOS (opcional):** as teclas de volume passam a mostrar só a ilha. Pede Acessibilidade ao ligar.\n- **Carregamento nas orelhas, como no iPhone:** \"Carregando\", tempo até carregar e a bateria com o nível real, sem abrir a ilha.\n- **Uso da IA nas orelhas (opcional):** anel com o limite mais usado (5 h, semana, Opus ou Sonnet).\n- **Nunca esconder a ilha** e **esconder o ícone da barra de menus**: opções novas.\n- **Teleprompter por voz:** segue o texto mesmo quando o reconhecimento erra nomes, jargões e números; se você pular um trecho, ele reencontra onde está.\n- **Configurações redesenhadas** com barra lateral, no estilo dos Ajustes do Sistema.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `1df864f7128df07bbb28f4e5417ecede97d50b32d242d31e930973ca2f75c36b`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.8.dmg",
+          "tamanho": 5021482,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.8/NotchFlow-1.0.8.dmg",
+          "sha256": "1df864f7128df07bbb28f4e5417ecede97d50b32d242d31e930973ca2f75c36b"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.7",
+      "nome": "NotchFlow 1.0.7",
+      "publicada_em": "2026-12-10T14:33:53Z",
+      "pre_release": false,
+      "url": "https://github.com/tony-junior012/orla-beta/releases/tag/v1.0.7",
+      "notas": "## NotchFlow 1.0.7\n\n**Criado por Tony Júnior — Tony Jr Technology Company & Studios.** © 2026. Todos os direitos reservados.\n\n- A tela \"Sobre\" mostra a autoria, o copyright e os Termos de Uso.\n- Os Termos de Uso também acompanham o instalador.\n\nAo instalar, você aceita os Termos de Uso.\n\nSHA-256 do DMG: `10d7a17681f38ea6be2c3c26a62ffe708456cbf3fff4cb61de227f542de42c8a`\n\nO app não é notarizado pela Apple: na primeira abertura, vá em Ajustes do Sistema > Privacidade e Segurança > **Abrir Mesmo Assim**.\n",
+      "arquivos": [
+        {
+          "nome": "NotchFlow-1.0.7.dmg",
+          "tamanho": 4746158,
+          "url": "https://github.com/tony-junior012/orla-beta/releases/download/v1.0.7/NotchFlow-1.0.7.dmg",
+          "sha256": "10d7a17681f38ea6be2c3c26a62ffe708456cbf3fff4cb61de227f542de42c8a"
+        }
+      ]
+    }
+  ]
+}
