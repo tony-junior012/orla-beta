@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Orla: a ilha no topo da tela do Mac e do Linux</title>
-  <meta name="description" content="O Orla transforma o notch do Mac numa ilha viva: música, timers, avisos e sessões do Claude Code no topo da tela. Beta para macOS; Linux em beta fechado.">
+  <meta name="description" content="O Orla transforma o notch do Mac numa ilha viva: música, timers, avisos e sessões do Claude Code no topo da tela. Beta para macOS e primeiro beta para Linux.">
   <meta name="theme-color" content="#13112b">
   <meta property="og:title" content="Orla">
-  <meta property="og:description" content="A ilha no topo da tela: música, timers, avisos e Claude Code. Beta para macOS.">
+  <meta property="og:description" content="A ilha no topo da tela: música, timers, avisos e Claude Code. Beta para macOS e Linux.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/orla-icone-512.png">
   <link rel="icon" href="assets/favicon-64.png" type="image/png">
@@ -221,15 +221,15 @@
             <a class="botao botao-claro botao-pequeno" href="#instalar" data-aba-link="mac">Instalar no Mac</a>
           </article>
           <article class="plataforma" aria-labelledby="pl-linux">
-            <span class="estado fechado">Beta fechado</span>
+            <span class="estado fechado">Primeiro beta</span>
             <h3 id="pl-linux">Linux</h3>
-            <p>Ubuntu e Linux Mint, com a ilha desenhada pelo próprio ambiente gráfico: uma extensão do GNOME Shell e outra do Cinnamon. Ainda sem download público.</p>
+            <p>Ubuntu e Linux Mint, com a ilha desenhada pelo próprio ambiente gráfico: uma extensão do GNOME Shell e outra do Cinnamon. É a primeira versão de teste: espere erros.</p>
             <ul>
               <li>Ubuntu 24.04 ou mais novo (GNOME 45+)</li>
               <li>Linux Mint 22 com Cinnamon</li>
               <li>Ilha e bolhas, música e vídeo, Claude Code, timer, bateria, volume e brilho</li>
             </ul>
-            <a class="botao botao-contorno botao-pequeno" href="#instalar" data-aba-link="linux">Ver requisitos</a>
+            <a class="botao botao-contorno botao-pequeno" href="#instalar" data-aba-link="linux">Instalar no Linux</a>
           </article>
           <article class="plataforma plataforma-windows" aria-labelledby="pl-win">
             <span class="estado breve">Em breve</span>
@@ -296,11 +296,11 @@
         </div>
 
         <div class="aba-painel" role="tabpanel" id="painel-linux" aria-labelledby="aba-linux" tabindex="0" hidden>
-          <div class="aviso-caixa" data-linux-fechado>
-            <h3>Beta fechado</h3>
-            <p>O pacote <code>.deb</code> e o repositório APT do Orla para Linux estão prontos e testados, mas ainda não foram publicados. Quando forem, os comandos de instalação aparecem aqui.</p>
+          <div class="aviso-caixa">
+            <h3>Primeiro beta</h3>
+            <p>Esta é a primeira versão do Orla para Linux. Erros, travamentos e funções que ainda faltam são normais nesta fase. As correções chegam pelo próprio APT, junto com as outras atualizações do sistema.</p>
           </div>
-          <div data-linux-comandos hidden></div>
+          <div data-linux-comandos hidden style="margin-top: var(--e-6)"></div>
 
           <div class="instalar-grade" style="margin-top: var(--e-7)">
             <div>
@@ -313,23 +313,19 @@
               </ul>
             </div>
             <div>
-              <h3>Como vai funcionar</h3>
+              <h3>Depois de instalar</h3>
               <ol class="passos" style="margin-top: var(--e-4)">
                 <li>
-                  <h4>Adicionar o repositório</h4>
-                  <p>Um repositório APT assinado com GPG: o <code>apt</code> confere cada atualização com a chave do Orla.</p>
-                </li>
-                <li>
-                  <h4>Instalar o pacote</h4>
-                  <p>Um só pacote, <code>orla</code>, com o núcleo, as extensões do GNOME e do Cinnamon e os Ajustes.</p>
-                </li>
-                <li>
                   <h4>Abrir pelo menu</h4>
-                  <p>Na primeira vez, o Orla ativa a ilha e liga Abrir ao iniciar sessão. No GNOME, saia da sessão e entre de novo uma vez. No Cinnamon, a ilha aparece na hora.</p>
+                  <p>Abra o Orla no menu de aplicativos. Na primeira vez, ele ativa a ilha, liga Abrir ao iniciar sessão e mostra a apresentação.</p>
+                </li>
+                <li>
+                  <h4>No GNOME, entrar de novo</h4>
+                  <p>No Ubuntu, saia da sessão e entre de novo uma vez: o GNOME só carrega extensões novas ao entrar. No Linux Mint, a ilha e o ícone no painel aparecem na hora.</p>
                 </li>
                 <li>
                   <h4>Atualizar</h4>
-                  <p>Pelo Atualizador de Programas, junto com o resto do sistema.</p>
+                  <p>Pelo Atualizador de Programas ou com <code>sudo apt upgrade</code>, junto com o resto do sistema.</p>
                 </li>
               </ol>
             </div>

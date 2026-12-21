@@ -121,8 +121,6 @@ if (alvoLinux && LINUX.repositorioApt) {
     </ol>
     ${LINUX.pacoteDeb.url ? `<p class="nota">Sem o APT: <a href="${LINUX.pacoteDeb.url}">baixe o pacote .deb</a>${LINUX.pacoteDeb.tamanho ? ` (${LINUX.pacoteDeb.tamanho})` : ""} e instale com <code>sudo apt install ./orla_*.deb</code>. Assim as atualizações não chegam sozinhas.</p>` : ""}`;
   alvoLinux.hidden = false;
-  document.querySelector("[data-linux-fechado]")?.setAttribute("hidden", "");
-  document.querySelectorAll(".estado.fechado").forEach((el) => { el.textContent = "Beta"; el.classList.remove("fechado"); });
 }
 
 /* ---------- Índice das páginas de leitura ---------- */

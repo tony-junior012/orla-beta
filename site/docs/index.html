@@ -208,7 +208,7 @@ notchflow-hook activity --id build --remove</code></pre>
 
         <section id="linux" aria-labelledby="t-linux">
           <h2 id="t-linux">No Linux</h2>
-          <p>A versão para Linux está em beta fechado, ainda sem download público. Ela usa a mesma lógica do Mac (o que a ilha mostra e quando), com a ilha desenhada dentro do ambiente gráfico: uma extensão do GNOME Shell no Ubuntu e uma do Cinnamon no Linux Mint.</p>
+          <p>A versão para Linux está no primeiro beta: erros e funções incompletas são esperados, e as correções chegam pelas atualizações do APT. Para instalar, veja <a href="../#linux">Instalar › Linux</a>. Ela usa a mesma lógica do Mac (o que a ilha mostra e quando), com a ilha desenhada dentro do ambiente gráfico: uma extensão do GNOME Shell no Ubuntu e uma do Cinnamon no Linux Mint.</p>
           <ul>
             <li><strong>Sempre a ilha flutuante:</strong> PCs não têm notch.</li>
             <li><strong>Música e vídeo pelo MPRIS</strong>, o padrão do Linux: Spotify, Firefox, Chrome, VLC e outros informam título, capa e posição.</li>
@@ -300,7 +300,7 @@ notchflow-hook activity --id build --remove</code></pre>
           </details>
           <details>
             <summary>Quando sai para Linux e para Windows?</summary>
-            <div><p>O Linux está em beta fechado: o pacote e o repositório estão prontos, falta publicar. O Windows vem depois, sem data ainda. As duas coisas aparecem primeiro em <a href="../novidades/">Novidades</a> e na <a href="../#instalar">página de instalação</a>.</p></div>
+            <div><p>O Linux já saiu, no primeiro beta, para Ubuntu 24.04 e Linux Mint 22: veja <a href="../#linux">como instalar</a>. O Windows vem depois, sem data ainda.</p></div>
           </details>
         </section>
 
@@ -317,6 +317,14 @@ defaults delete app.notchflow.NotchFlow</code></pre>
             <button class="copiar" type="button" data-copiar-de="[data-comando-remover]">Copiar</button>
           </div>
           <p>Para revogar as permissões: Ajustes do Sistema › Privacidade e Segurança.</p>
+
+          <h3>No Linux</h3>
+          <div class="comando">
+            <pre><code data-comando-remover-linux>sudo apt remove orla
+sudo rm /etc/apt/sources.list.d/orla.list /etc/apt/keyrings/orla.gpg</code></pre>
+            <button class="copiar" type="button" data-copiar-de="[data-comando-remover-linux]">Copiar</button>
+          </div>
+          <p>As preferências ficam em <code>~/.config/orla</code>. Apague a pasta se não for voltar.</p>
         </section>
       </div>
     </div>

@@ -289,7 +289,18 @@ function iniciarAbertura() {
   // Escolher uma cena toca-a do começo (mesmo pausado ou com movimento reduzido: é um pedido seu).
   chips.forEach((chip, i) => chip.addEventListener("click", () => roteiro.irParaCena(i)));
 
-  // Sólido ou Vidro, como em Configurações › Aparência › Estilo.
+  // Sólido ou Vidro, como em Configurações › Aparência › Estilo. O vidro mostra o papel de
+  // parede desfocado: uma cópia dele dentro da ilha, alinhada com o original.
+  const papel = tela.querySelector(".papel-de-parede");
+  if (papel) {
+    const fundo = document.createElement("div");
+    fundo.className = "vidro-fundo";
+    fundo.setAttribute("aria-hidden", "true");
+    const copia = papel.cloneNode(true);
+    copia.querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
+    fundo.appendChild(copia);
+    ilha.elIlha.prepend(fundo);
+  }
   const material = raiz.querySelectorAll("[data-material]");
   material.forEach((b) => b.addEventListener("click", () => {
     palco.dataset.material = b.dataset.material;

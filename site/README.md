@@ -39,16 +39,9 @@ Para mudar o site, edite `site/` no `orla-beta` e faça push na `main`.
 
 ## Linux
 
-Quando o repositório APT do Linux estiver no ar, preencha `js/config.js`:
+O Linux está no primeiro beta. O repositório APT fica em `tony-junior012/orla-apt` (publicado em https://tony-junior012.github.io/orla-apt) e está configurado em `js/config.js`. A aba Linux mostra os comandos do `apt`, o link do `.deb` e o aviso de que é a primeira versão de teste.
 
-```js
-export const LINUX = {
-  repositorioApt: "https://endereco-do-repositorio",
-  pacoteDeb: { url: "https://.../orla_x.y.z_amd64.deb", tamanho: "1,2 MB" },
-};
-```
-
-Enquanto `repositorioApt` estiver vazio, a aba Linux mostra "Beta fechado" e nenhum comando de instalação, para não exibir comando que não funciona. Preenchido, aparecem os comandos do `apt` e o botão do `.deb`.
+A cada versão nova do Linux, troque em `js/config.js` o endereço e o tamanho do `.deb` (o nome do arquivo muda com a versão). Os comandos do APT não mudam. Se `repositorioApt` ficar vazio, a aba esconde os comandos.
 
 ## Domínio próprio
 

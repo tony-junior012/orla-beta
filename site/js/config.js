@@ -11,8 +11,8 @@
  * `pacoteDeb` é opcional: o link direto do .deb, para quem não quer o repositório.
  */
 export const LINUX = {
-  repositorioApt: "",
-  pacoteDeb: { url: "", tamanho: "" },
+  repositorioApt: "https://tony-junior012.github.io/orla-apt",
+  pacoteDeb: { url: "https://tony-junior012.github.io/orla-apt/pool/main/o/orla/orla_0.0.6~fase6_amd64.deb", tamanho: "14,5 MB" },
 };
 
 /* Repositório público das releases do macOS. */
