@@ -3,7 +3,7 @@
 O Orla se chamava NotchFlow até a versão 1.0.13. Estes termos valem para as duas versões.
 
 **Titular:** Tony Júnior — Tony Jr Technology Company & Studios ("Titular").
-**Última atualização:** 10 de dezembro de 2026.
+**Última atualização:** 23 de dezembro de 2026.
 
 Ao instalar ou usar o Orla, você aceita estes termos. Se não concordar, não use o app.
 
@@ -56,6 +56,7 @@ obrigação de pagamento.
 ## 8. Marcas de terceiros
 
 Apple, macOS, MacBook e Dynamic Island são marcas da Apple Inc. Claude é marca da Anthropic;
+OpenAI, ChatGPT e Codex, da OpenAI; OpenCode, da Anomaly; Cursor, da Anysphere; Gemini, do Google;
 Spotify, da Spotify AB; GitHub, da GitHub, Inc. O Orla não é afiliado nem endossado por essas
 empresas. Dados de clima: [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0).
 
