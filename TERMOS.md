@@ -56,7 +56,8 @@ obrigação de pagamento.
 ## 8. Marcas de terceiros
 
 Apple, macOS, MacBook e Dynamic Island são marcas da Apple Inc. Claude é marca da Anthropic;
-OpenAI, ChatGPT e Codex, da OpenAI; OpenCode, da Anomaly; Cursor, da Anysphere; Gemini, do Google;
+OpenAI, ChatGPT e Codex, da OpenAI; OpenCode, da Anomaly; Cursor, da Anysphere; Gemini e Antigravity, do Google;
+Qwen, da Alibaba Cloud;
 Spotify, da Spotify AB; GitHub, da GitHub, Inc. O Orla não é afiliado nem endossado por essas
 empresas. Dados de clima: [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0).
 
